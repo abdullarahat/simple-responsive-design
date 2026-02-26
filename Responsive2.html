@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Website</title>
+
+    <style>
+        body{
+            border: 1px solid red;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .img-container{
+            display: flex;
+        }
+
+         .img-container div{
+            width: 50%;
+         }
+
+         .img-container img{
+         width: 100%;
+          
+         }
+
+         @media screen and (max-width:576px) {
+            .img-container{
+                flex-direction: column-reverse;
+            }
+
+              .img-container div{
+            width: 100%;
+         }
+            
+         }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Responsive Website</h1>
+
+        <ol>
+            <li>Viewport meta tag</li>
+            <li>CSS Relative Unit</li>
+            <li>Body max width and horizontal centar align</li>
+            <li>image fluid</li>
+            <li>two coloum flex and use media queary with flex direction column</li>
+            <li>multi column: grid layout</li>
+            <li>menu responsive: will need JavaScript</li>
+        </ol>
+    </header>
+
+    <main>
+        <div class="img-container">
+            <div>
+                   <img src="healthyFood.jpeg" alt="">
+            </div>
+            <div>
+                 <img src="wolf.jpg" alt="">
+            </div>
+        </div>
+     
+       
+    </main>
+    
+</body>
+</html>
